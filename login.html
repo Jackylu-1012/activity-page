@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 會員登入</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="login.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="auth-wrap">
+        <section class="auth-card reveal">
+          <span class="eyebrow">會員登入</span>
+          <h1 class="auth-title">登入後即可報名與查詢紀錄</h1>
+          <p class="section-text">此頁對應文件中的登入頁需求，保留帳號、密碼、登入按鈕與返回首頁連結，並示範常見提示訊息。</p>
+          <form style="display: grid; gap: 16px; margin-top: 24px">
+            <div class="field">
+              <label for="account">Email / 帳號</label>
+              <input id="account" type="email" placeholder="name@example.com" />
+            </div>
+            <div class="field">
+              <label for="password">密碼</label>
+              <input id="password" type="password" placeholder="請輸入密碼" />
+            </div>
+            <div class="callout warning">示意訊息：帳號或密碼錯誤時，可在此區塊回饋結果。</div>
+            <div class="toolbar-actions">
+              <button class="button secondary" data-demo-submit data-target="my-registrations.html" data-notice="登入成功" type="submit">登入</button>
+              <button class="quiet-button" data-reset-form type="button">清除</button>
+              <a class="ghost-button" style="color: var(--primary-strong); border-color: var(--line); background: #fff" href="index.html">返回首頁</a>
+            </div>
+          </form>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

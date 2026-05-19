@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 編輯活動</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-event-edit.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="main-section" style="padding-top: 42px">
+        <div class="two-column">
+          <form class="form-card reveal">
+            <div class="section-head">
+              <div>
+                <h1 class="section-title">編輯活動</h1>
+                <p class="section-text">與新增活動頁相同，但先帶入原始資料。這裡也額外顯示目前已報名人數。</p>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="field"><label for="edit-event-name">活動名稱</label><input id="edit-event-name" type="text" value="生成式 AI 產品工作坊" /></div>
+              <div class="field"><label for="edit-event-date">活動日期</label><input id="edit-event-date" type="datetime-local" value="2026-06-12T13:30" /></div>
+              <div class="field"><label for="edit-location">活動地點</label><input id="edit-location" type="text" value="台北創新實驗中心 5F" /></div>
+              <div class="field"><label for="edit-quota">名額上限</label><input id="edit-quota" type="number" value="90" /></div>
+              <div class="field"><label for="edit-signup-start">報名開始時間</label><input id="edit-signup-start" type="datetime-local" value="2026-05-20T09:00" /></div>
+              <div class="field"><label for="edit-signup-end">報名截止時間</label><input id="edit-signup-end" type="datetime-local" value="2026-06-08T23:59" /></div>
+              <div class="field"><label for="edit-status">活動狀態</label><select id="edit-status"><option selected>上線</option><option>草稿</option><option>關閉</option></select></div>
+              <div class="field"><label for="edit-open">是否開放報名</label><select id="edit-open"><option selected>是</option><option>否</option></select></div>
+              <div class="field-full"><label for="edit-description">活動說明</label><textarea id="edit-description">示範完整報名流程、RWD 切版與後台管理畫面規劃。</textarea></div>
+            </div>
+            <div class="toolbar-actions" style="margin-top: 20px">
+              <button class="button" data-demo-submit data-target="admin-events.html" data-notice="活動已更新" type="submit">儲存變更</button>
+              <a class="quiet-button" href="admin-events.html">返回列表</a>
+            </div>
+          </form>
+          <aside class="panel-stack">
+            <div class="info-panel reveal">
+              <h3 class="panel-title">目前狀態</h3>
+              <div class="data-list">
+                <div class="data-row"><span class="data-label">已報名人數</span><span class="data-value">72</span></div>
+                <div class="data-row"><span class="data-label">剩餘名額</span><span class="data-value">18</span></div>
+                <div class="data-row"><span class="data-label">活動狀態</span><span class="data-value"><span class="status-pill open">開放報名</span></span></div>
+              </div>
+            </div>
+            <div class="callout warning reveal">若調降名額低於目前已報名人數，後端需要先阻擋或轉為候補。</div>
+          </aside>
+        </div>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 權限不足</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="403.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="message-wrap">
+        <section class="message-card reveal">
+          <div class="message-icon error">403</div>
+          <h1 class="message-title">權限不足</h1>
+          <p class="section-text">當使用者進入不屬於自己角色的頁面時，應清楚提示目前沒有存取權限，並提供返回首頁與返回上一頁的選項。</p>
+          <div class="toolbar-actions" style="margin-top: 22px">
+            <a class="button secondary" href="index.html">返回首頁</a>
+            <a class="quiet-button" href="javascript:history.back()">返回上一頁</a>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

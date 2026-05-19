@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 活動管理</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-events.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="main-section" style="padding-top: 42px">
+        <div class="table-card reveal">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">活動管理</h1>
+              <p class="section-text">查詢區與表格欄位依文件配置：活動名稱、活動日期、報名期間、名額、已報名人數、活動狀態與操作。</p>
+            </div>
+            <div class="toolbar-actions">
+              <a class="button secondary" href="admin-event-create.html">新增活動</a>
+            </div>
+          </div>
+          <div class="chip-row" style="margin-bottom: 18px">
+            <span class="chip">活動名稱</span>
+            <span class="chip">活動狀態</span>
+            <span class="chip">報名狀態</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>活動名稱</th>
+                  <th>活動日期</th>
+                  <th>報名期間</th>
+                  <th>名額</th>
+                  <th>已報名</th>
+                  <th>活動狀態</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>生成式 AI 產品工作坊</td>
+                  <td>2026/06/12</td>
+                  <td>05/20 - 06/08</td>
+                  <td>90</td>
+                  <td>72</td>
+                  <td><span class="status-pill open">開放報名</span></td>
+                  <td class="toolbar-actions">
+                    <a class="quiet-button" href="event-detail.html">查看</a>
+                    <a class="quiet-button" href="admin-event-edit.html">編輯</a>
+                    <a class="quiet-button" href="admin-registrations.html">查看名單</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td>前端介面重構 Sprint</td>
+                  <td>2026/06/03</td>
+                  <td>05/10 - 05/26</td>
+                  <td>40</td>
+                  <td>40</td>
+                  <td><span class="status-pill full">名額已滿</span></td>
+                  <td class="toolbar-actions">
+                    <a class="quiet-button" href="admin-event-edit.html">編輯</a>
+                    <button class="quiet-button" data-confirm-message="是否確定關閉報名？" data-notice="報名已關閉">關閉報名</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

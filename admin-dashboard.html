@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 後台首頁</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-dashboard.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main>
+        <section class="hero">
+          <div class="hero-inner">
+            <div class="hero-panel reveal">
+              <div class="hero-grid">
+                <div>
+                  <span class="eyebrow">後台儀表板</span>
+                  <h1>快速掌握活動與報名概況。</h1>
+                  <p>儀表板頁面以總活動數、開放報名數、總報名人數與近期活動為核心，讓管理者一進來就能定位目前壓力點。</p>
+                  <div class="hero-actions">
+                    <a class="button" href="admin-event-create.html">新增活動</a>
+                    <a class="ghost-button" href="admin-registrations.html">查看報名名單</a>
+                  </div>
+                </div>
+                <div class="hero-stats">
+                  <div class="stat-card"><span>總活動數</span><strong>14</strong></div>
+                  <div class="stat-card"><span>開放報名</span><strong>06</strong></div>
+                  <div class="stat-card"><span>總報名人數</span><strong>928</strong></div>
+                  <div class="stat-card"><span>今日新增</span><strong>128</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="main-section">
+          <div class="two-column">
+            <div class="panel-stack">
+              <div class="surface-card reveal">
+                <div class="section-head">
+                  <div>
+                    <h2 class="section-title">近期活動</h2>
+                    <p class="section-text">顯示即將開始或壓力較高的活動，方便優先處理。</p>
+                  </div>
+                </div>
+                <div class="timeline">
+                  <article class="timeline-item">
+                    <div class="timeline-mark">06/12</div>
+                    <div>
+                      <h3 class="panel-title">生成式 AI 產品工作坊</h3>
+                      <p class="panel-copy">72 / 90 人，開放報名中，建議確認現場座位配置與候補流程。</p>
+                    </div>
+                  </article>
+                  <article class="timeline-item">
+                    <div class="timeline-mark">06/03</div>
+                    <div>
+                      <h3 class="panel-title">前端介面重構 Sprint</h3>
+                      <p class="panel-copy">已滿席，需預備現場簽到與候補通知。</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
+            <aside class="panel-stack">
+              <div class="info-panel reveal">
+                <h3 class="panel-title">快速操作入口</h3>
+                <div class="toolbar-actions">
+                  <a class="button secondary" href="admin-events.html">活動管理</a>
+                  <a class="quiet-button" href="admin-registrations.html">查看名單</a>
+                  <a class="quiet-button" href="admin-event-edit.html">編輯活動</a>
+                </div>
+              </div>
+              <div class="metric-grid reveal">
+                <div class="metric-card"><span class="metric-label">待確認取消</span><strong class="metric-value">07</strong></div>
+                <div class="metric-card"><span class="metric-label">候補人數</span><strong class="metric-value">19</strong></div>
+                <div class="metric-card"><span class="metric-label">未登入失敗</span><strong class="metric-value">23</strong></div>
+                <div class="metric-card"><span class="metric-label">關閉活動</span><strong class="metric-value">02</strong></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

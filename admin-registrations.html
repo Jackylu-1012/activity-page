@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 報名名單</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-registrations.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="main-section" style="padding-top: 42px">
+        <div class="table-card reveal">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">報名名單列表</h1>
+              <p class="section-text">這頁整合活動名稱、總數、查詢條件與報名名單表格，支援查看詳情、修改狀態、取消與匯出。</p>
+            </div>
+            <div class="chip-row">
+              <span class="chip">活動：生成式 AI 產品工作坊</span>
+              <span class="chip">報名總數：72</span>
+            </div>
+          </div>
+          <div class="chip-row" style="margin-bottom: 18px">
+            <span class="chip">姓名</span>
+            <span class="chip">Email</span>
+            <span class="chip">報名狀態</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>報名編號</th>
+                  <th>姓名</th>
+                  <th>Email</th>
+                  <th>電話</th>
+                  <th>報名時間</th>
+                  <th>報名狀態</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>REG-260519-084</td>
+                  <td>王怡君</td>
+                  <td>eva.wang@example.com</td>
+                  <td>0912-456-321</td>
+                  <td>2026/05/19 10:42</td>
+                  <td><span class="status-pill open">已報名</span></td>
+                  <td class="toolbar-actions">
+                    <a class="quiet-button" href="admin-registration-detail.html">查看詳情</a>
+                    <button class="quiet-button" data-confirm-message="是否確定取消此報名？" data-notice="報名狀態已更新">取消報名</button>
+                  </td>
+                </tr>
+                <tr>
+                  <td>REG-260518-052</td>
+                  <td>林冠宇</td>
+                  <td>ray.lin@example.com</td>
+                  <td>0930-222-815</td>
+                  <td>2026/05/18 16:09</td>
+                  <td><span class="status-pill pending">候補中</span></td>
+                  <td class="toolbar-actions">
+                    <a class="quiet-button" href="admin-registration-detail.html">查看詳情</a>
+                    <button class="quiet-button" data-notice="名單已匯出">匯出名單</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

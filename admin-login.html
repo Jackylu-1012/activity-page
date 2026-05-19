@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 後台登入</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin-auth" data-page="admin-login.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="auth-wrap">
+        <section class="auth-card reveal">
+          <span class="eyebrow">管理後台登入</span>
+          <h1 class="auth-title">供活動管理者與系統管理者進入後台</h1>
+          <p class="section-text">前後台可共用帳號體系，但此頁在資訊架構上維持獨立，方便後續權限控管與導流。</p>
+          <form style="display: grid; gap: 16px; margin-top: 24px">
+            <div class="field">
+              <label for="admin-account">帳號</label>
+              <input id="admin-account" type="text" placeholder="admin@example.com" />
+            </div>
+            <div class="field">
+              <label for="admin-password">密碼</label>
+              <input id="admin-password" type="password" placeholder="請輸入密碼" />
+            </div>
+            <div class="toolbar-actions">
+              <button class="button secondary" data-demo-submit data-target="admin-dashboard.html" data-notice="已登入後台" type="submit">登入</button>
+              <button class="quiet-button" data-reset-form type="button">清除</button>
+            </div>
+          </form>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

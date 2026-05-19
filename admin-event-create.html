@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 新增活動</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-event-create.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="main-section" style="padding-top: 42px">
+        <form class="form-card reveal">
+          <div class="section-head">
+            <div>
+              <h1 class="section-title">新增活動</h1>
+              <p class="section-text">欄位依文件配置：活動名稱、說明、日期、地點、報名起訖、名額、開放設定、狀態與注意事項。</p>
+            </div>
+          </div>
+          <div class="form-grid">
+            <div class="field"><label for="event-name">活動名稱</label><input id="event-name" type="text" placeholder="請輸入活動名稱" /></div>
+            <div class="field"><label for="event-date">活動日期</label><input id="event-date" type="datetime-local" /></div>
+            <div class="field"><label for="location">活動地點</label><input id="location" type="text" placeholder="例：台北創新實驗中心 5F" /></div>
+            <div class="field"><label for="quota">名額上限</label><input id="quota" type="number" placeholder="90" /></div>
+            <div class="field"><label for="signup-start">報名開始時間</label><input id="signup-start" type="datetime-local" /></div>
+            <div class="field"><label for="signup-end">報名截止時間</label><input id="signup-end" type="datetime-local" /></div>
+            <div class="field"><label for="open-status">是否開放報名</label><select id="open-status"><option>是</option><option>否</option></select></div>
+            <div class="field"><label for="event-status">活動狀態</label><select id="event-status"><option>草稿</option><option>上線</option><option>關閉</option></select></div>
+            <div class="field-full"><label for="description">活動說明</label><textarea id="description" placeholder="輸入活動內容、流程與參與價值"></textarea></div>
+            <div class="field-full"><label for="notice">注意事項</label><textarea id="notice" placeholder="輸入取消規則、設備要求或其他提醒"></textarea></div>
+          </div>
+          <div class="toolbar-actions" style="margin-top: 20px">
+            <button class="button" data-demo-submit data-target="admin-events.html" data-notice="活動已建立" type="submit">儲存</button>
+            <button class="quiet-button" data-reset-form type="button">清除</button>
+            <a class="ghost-button" style="color: var(--primary-strong); border-color: var(--line); background: #fff" href="admin-events.html">返回列表</a>
+          </div>
+        </form>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

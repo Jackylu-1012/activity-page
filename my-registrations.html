@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 我的報名</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="my-registrations.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main>
+        <section class="hero">
+          <div class="hero-inner">
+            <div class="hero-panel reveal">
+              <div class="hero-grid">
+                <div>
+                  <span class="eyebrow">會員頁面</span>
+                  <h1>我的報名列表</h1>
+                  <p>提供活動名稱、日期、報名時間、狀態與操作欄位，並示範以表格承載會員查詢與取消報名入口。</p>
+                </div>
+                <div class="hero-stats">
+                  <div class="stat-card"><span>已報名</span><strong>04</strong></div>
+                  <div class="stat-card"><span>已完成</span><strong>02</strong></div>
+                  <div class="stat-card"><span>候補中</span><strong>01</strong></div>
+                  <div class="stat-card"><span>可取消</span><strong>01</strong></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="main-section">
+          <div class="table-card reveal">
+            <div class="section-head">
+              <div>
+                <h2 class="section-title">我的報名</h2>
+                <p class="section-text">這裡預留查詢條件區塊，未串接資料庫前先用靜態資料示意狀態分布與操作流程。</p>
+              </div>
+              <div class="chip-row">
+                <span class="chip">活動名稱</span>
+                <span class="chip">日期區間</span>
+                <span class="chip">報名狀態</span>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>活動名稱</th>
+                    <th>活動日期</th>
+                    <th>報名時間</th>
+                    <th>報名狀態</th>
+                    <th>操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>生成式 AI 產品工作坊</td>
+                    <td>2026/06/12</td>
+                    <td>2026/05/19 10:42</td>
+                    <td><span class="status-pill open">已報名</span></td>
+                    <td class="toolbar-actions"><a class="quiet-button" href="registration-detail.html">查看詳情</a></td>
+                  </tr>
+                  <tr>
+                    <td>前端介面重構 Sprint</td>
+                    <td>2026/06/03</td>
+                    <td>2026/05/14 15:26</td>
+                    <td><span class="status-pill pending">候補中</span></td>
+                    <td class="toolbar-actions"><a class="quiet-button" href="registration-detail.html">查看詳情</a></td>
+                  </tr>
+                  <tr>
+                    <td>跨域設計與服務體驗論壇</td>
+                    <td>2026/04/18</td>
+                    <td>2026/03/30 09:12</td>
+                    <td><span class="status-pill done">已完成</span></td>
+                    <td class="toolbar-actions"><a class="quiet-button" href="registration-detail.html">查看詳情</a></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

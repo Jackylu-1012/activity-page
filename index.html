@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 首頁</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="index.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="hero-panel reveal">
+            <div class="hero-grid">
+              <div>
+                <span class="eyebrow">活動招募中 ・ 今日 <span data-today></span></span>
+                <h1>從公開報名到名單管理，一套流程完成。</h1>
+                <p>
+                  這個靜態示範站依照案例 C 的需求切出前台、會員與管理後台頁面。首頁以活動狀態、剩餘名額與報名節點為主，讓使用者先判斷是否值得進一步查看。
+                </p>
+                <div class="hero-actions">
+                  <a class="button" href="#events">查看活動</a>
+                  <a class="ghost-button" href="admin-dashboard.html">進入管理示意</a>
+                </div>
+              </div>
+              <div class="hero-stats">
+                <div class="stat-card">
+                  <span>目前開放報名</span>
+                  <strong>06 場</strong>
+                </div>
+                <div class="stat-card">
+                  <span>今日新增報名</span>
+                  <strong>128</strong>
+                </div>
+                <div class="stat-card">
+                  <span>待開始活動</span>
+                  <strong>03 場</strong>
+                </div>
+                <div class="stat-card">
+                  <span>平均滿席率</span>
+                  <strong>82%</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <section class="main-section" id="events">
+          <div class="section-head">
+            <div>
+              <h2 class="section-title">活動列表</h2>
+              <p class="section-text">活動卡片保留名稱、活動日期、報名區間、名額與狀態標籤，對應文件中的首頁 / 活動列表頁需求。</p>
+            </div>
+            <div class="chip-row">
+              <span class="chip">前台頁面</span>
+              <span class="chip">狀態導向</span>
+              <span class="chip">立即報名</span>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="surface-card reveal">
+              <div class="badge-row">
+                <span class="status-pill open">開放報名</span>
+                <span class="chip">技術工作坊</span>
+              </div>
+              <h3>生成式 AI 產品工作坊</h3>
+              <p>聚焦產品規劃、提示設計與團隊實作流程，適合產品經理與工程團隊參與。</p>
+              <div class="data-list">
+                <div class="data-row"><span class="data-label">活動日期</span><span class="data-value">2026/06/12 13:30</span></div>
+                <div class="data-row"><span class="data-label">報名區間</span><span class="data-value">05/20 - 06/08</span></div>
+                <div class="data-row"><span class="data-label">名額狀態</span><span class="data-value">72 / 90</span></div>
+              </div>
+              <div class="panel-actions">
+                <a class="button secondary" href="event-detail.html">查看詳情</a>
+                <a class="quiet-button" href="register.html">立即報名</a>
+              </div>
+            </article>
+
+            <article class="surface-card reveal">
+              <div class="badge-row">
+                <span class="status-pill pending">尚未開始</span>
+                <span class="chip">校園論壇</span>
+              </div>
+              <h3>跨域設計與服務體驗論壇</h3>
+              <p>整合服務流程、介面設計與活動經營案例，提供學生與校友交流場域。</p>
+              <div class="data-list">
+                <div class="data-row"><span class="data-label">活動日期</span><span class="data-value">2026/06/28 09:00</span></div>
+                <div class="data-row"><span class="data-label">報名開始</span><span class="data-value">2026/05/24</span></div>
+                <div class="data-row"><span class="data-label">名額上限</span><span class="data-value">120 位</span></div>
+              </div>
+              <div class="panel-actions">
+                <a class="button secondary" href="event-detail.html">查看詳情</a>
+                <button class="quiet-button" disabled>尚未開放</button>
+              </div>
+            </article>
+
+            <article class="surface-card reveal">
+              <div class="badge-row">
+                <span class="status-pill full">名額已滿</span>
+                <span class="chip">實作衝刺</span>
+              </div>
+              <h3>前端介面重構 Sprint</h3>
+              <p>以實戰方式完成既有產品重構，聚焦資訊密度、視覺優先級與互動節奏。</p>
+              <div class="data-list">
+                <div class="data-row"><span class="data-label">活動日期</span><span class="data-value">2026/06/03 10:00</span></div>
+                <div class="data-row"><span class="data-label">報名截止</span><span class="data-value">2026/05/26</span></div>
+                <div class="data-row"><span class="data-label">名額狀態</span><span class="data-value">40 / 40</span></div>
+              </div>
+              <div class="panel-actions">
+                <a class="button secondary" href="event-detail.html">查看詳情</a>
+                <button class="quiet-button" disabled>名額已滿</button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="main-section">
+          <div class="three-column">
+            <div class="info-panel reveal">
+              <h3 class="panel-title">報名規則摘要</h3>
+              <ul class="list">
+                <li>需先登入才能報名。</li>
+                <li>超過報名截止日即不可送出。</li>
+                <li>同一活動不可重複報名。</li>
+              </ul>
+            </div>
+            <div class="info-panel reveal">
+              <h3 class="panel-title">活動狀態定義</h3>
+              <ul class="list">
+                <li>開放報名：可直接前往表單。</li>
+                <li>尚未開始：可先查看詳情與時間。</li>
+                <li>已截止 / 額滿：僅供查閱，不可提交。</li>
+              </ul>
+            </div>
+            <div class="surface-card dark reveal">
+              <h3>主流程起點</h3>
+              <p>首頁是最重要的轉換入口，因此首屏同時呈現活動密度、狀態分布與後台總覽入口，方便示範整體系統架構。</p>
+              <div class="panel-actions">
+                <a class="ghost-button" href="my-registrations.html">我的報名</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

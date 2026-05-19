@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 報名失敗</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="register-fail.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="message-wrap">
+        <section class="message-card reveal">
+          <div class="message-icon error">!</div>
+          <h1 class="message-title">報名未完成</h1>
+          <p class="section-text">此頁用來集中展示規則不符或流程失敗時的提示，例如未登入、尚未開放、已截止、名額已滿或重複報名。</p>
+          <div class="timeline" style="margin-top: 20px">
+            <article class="timeline-item">
+              <div class="timeline-mark">1</div>
+              <div>
+                <h3 class="panel-title">可能原因</h3>
+                <p class="panel-copy">目前示例狀態為「活動已額滿」，因此表單無法被接受。</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-mark">2</div>
+              <div>
+                <h3 class="panel-title">建議下一步</h3>
+                <p class="panel-copy">回到活動詳情查看候補資訊，或返回列表選擇其他仍開放報名的活動。</p>
+              </div>
+            </article>
+          </div>
+          <div class="toolbar-actions" style="margin-top: 24px">
+            <a class="button secondary" href="event-detail.html">返回活動詳情</a>
+            <a class="quiet-button" href="index.html">返回活動列表</a>
+            <a class="ghost-button" style="color: var(--primary-strong); border-color: var(--line); background: #fff" href="login.html">前往登入</a>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

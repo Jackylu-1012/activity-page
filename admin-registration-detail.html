@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 後台報名詳情</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="admin" data-page="admin-registration-detail.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main class="main-section" style="padding-top: 42px">
+        <div class="two-column">
+          <div class="panel-stack">
+            <div class="surface-card reveal">
+              <span class="eyebrow" style="color: var(--primary-strong); background: rgba(0, 124, 124, 0.1)">管理者視角</span>
+              <h1 class="page-title" style="margin-top: 18px">報名詳情</h1>
+              <p class="section-text">管理者可查看活動名稱、使用者資料、報名資料、狀態、建立時間與更新時間，必要時手動取消。</p>
+            </div>
+            <div class="table-card reveal">
+              <h3 class="panel-title">報名資料</h3>
+              <div class="data-list" style="margin-top: 16px">
+                <div class="data-row"><span class="data-label">活動名稱</span><span class="data-value">生成式 AI 產品工作坊</span></div>
+                <div class="data-row"><span class="data-label">報名編號</span><span class="data-value">REG-260519-084</span></div>
+                <div class="data-row"><span class="data-label">姓名</span><span class="data-value">王怡君</span></div>
+                <div class="data-row"><span class="data-label">Email</span><span class="data-value">eva.wang@example.com</span></div>
+                <div class="data-row"><span class="data-label">電話</span><span class="data-value">0912-456-321</span></div>
+                <div class="data-row"><span class="data-label">備註</span><span class="data-value">需要英文字幕投影。</span></div>
+              </div>
+            </div>
+          </div>
+          <aside class="panel-stack">
+            <div class="info-panel reveal">
+              <h3 class="panel-title">狀態與紀錄</h3>
+              <div class="data-list">
+                <div class="data-row"><span class="data-label">報名狀態</span><span class="data-value"><span class="status-pill open">已報名</span></span></div>
+                <div class="data-row"><span class="data-label">建立時間</span><span class="data-value">2026/05/19 10:42</span></div>
+                <div class="data-row"><span class="data-label">更新時間</span><span class="data-value">2026/05/19 10:42</span></div>
+                <div class="data-row"><span class="data-label">操作紀錄</span><span class="data-value">初次建立</span></div>
+              </div>
+            </div>
+            <div class="toolbar-actions reveal">
+              <button class="button secondary" data-notice="狀態已調整">修改狀態</button>
+              <button class="button danger" data-confirm-message="是否手動取消這筆報名？" data-target="admin-registrations.html" data-notice="已手動取消">手動取消</button>
+              <a class="quiet-button" href="admin-registrations.html">返回名單列表</a>
+            </div>
+          </aside>
+        </div>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>

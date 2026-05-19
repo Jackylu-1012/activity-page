@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>活動報名系統 | 活動詳情</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body data-shell="frontend" data-page="event-detail.html">
+    <div class="page-shell">
+      <header class="site-header" data-render="header"></header>
+      <main>
+        <section class="hero">
+          <div class="hero-inner">
+            <div class="hero-panel reveal">
+              <div class="hero-grid">
+                <div>
+                  <span class="eyebrow">活動詳情頁</span>
+                  <h1>生成式 AI 產品工作坊</h1>
+                  <p>這頁對應文件中的單一活動完整資訊頁，包含活動主視覺、基本資訊、報名資訊、活動說明與規則提示。</p>
+                  <div class="hero-actions">
+                    <a class="button" href="register.html">立即報名</a>
+                    <a class="ghost-button" href="index.html">返回活動列表</a>
+                  </div>
+                </div>
+                <div class="surface-card">
+                  <div class="badge-row">
+                    <span class="status-pill open">開放報名</span>
+                    <span class="chip">剩餘 18 席</span>
+                  </div>
+                  <div class="data-list" style="margin-top: 16px">
+                    <div class="data-row"><span class="data-label">活動日期</span><span class="data-value">2026/06/12 13:30 - 17:30</span></div>
+                    <div class="data-row"><span class="data-label">活動地點</span><span class="data-value">台北創新實驗中心 5F</span></div>
+                    <div class="data-row"><span class="data-label">報名期間</span><span class="data-value">2026/05/20 - 2026/06/08</span></div>
+                    <div class="data-row"><span class="data-label">聯絡資訊</span><span class="data-value">events@example.com</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="main-section">
+          <div class="two-column">
+            <div class="panel-stack">
+              <article class="surface-card reveal">
+                <h2 class="page-title">活動介紹</h2>
+                <p class="section-text">
+                  工作坊會以真實活動管理情境為主軸，示範從需求整理、視覺系統建立，到前台報名與後台名單維運的完整流程。內容涵蓋產品策略、表單設計、資料驗證與操作權限。
+                </p>
+              </article>
+              <article class="surface-card reveal">
+                <h3 class="panel-title">活動說明與注意事項</h3>
+                <ul class="list">
+                  <li>需自備筆電參與分組實作。</li>
+                  <li>現場提供 Wi-Fi、簡報素材與表單範例。</li>
+                  <li>如需取消，請於活動前 48 小時完成。</li>
+                  <li>若重複報名，系統將以第一筆紀錄為準。</li>
+                </ul>
+              </article>
+              <article class="surface-card reveal">
+                <h3 class="panel-title">報名資格與取消規則</h3>
+                <div class="detail-grid">
+                  <div class="callout">
+                    <strong>報名資格</strong>
+                    <p class="list-copy">開放設計、產品、工程與專案經理報名，若無相關背景亦可參加基礎場次。</p>
+                  </div>
+                  <div class="callout warning">
+                    <strong>取消規則</strong>
+                    <p class="list-copy">活動前 48 小時內取消將保留紀錄，候補名額會依序遞補。</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <aside class="panel-stack">
+              <div class="info-panel reveal">
+                <h3 class="panel-title">基本資訊</h3>
+                <div class="data-list">
+                  <div class="data-row"><span class="data-label">活動類型</span><span class="data-value">工作坊</span></div>
+                  <div class="data-row"><span class="data-label">適合對象</span><span class="data-value">產品 / 設計 / 工程</span></div>
+                  <div class="data-row"><span class="data-label">講者</span><span class="data-value">EventFlow Studio</span></div>
+                </div>
+              </div>
+              <div class="info-panel reveal">
+                <h3 class="panel-title">報名資訊</h3>
+                <div class="data-list">
+                  <div class="data-row"><span class="data-label">名額上限</span><span class="data-value">90</span></div>
+                  <div class="data-row"><span class="data-label">已報名</span><span class="data-value">72</span></div>
+                  <div class="data-row"><span class="data-label">是否開放</span><span class="data-value">是</span></div>
+                </div>
+              </div>
+              <div class="callout danger reveal">請先登入後再提交報名表單，避免資料無法關聯到個人紀錄。</div>
+            </aside>
+          </div>
+        </section>
+      </main>
+      <footer class="site-footer" data-render="footer"></footer>
+    </div>
+  </body>
+</html>
